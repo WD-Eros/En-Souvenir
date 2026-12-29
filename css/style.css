@@ -1,0 +1,89 @@
+@charset "UTF-8";
+
+/**************************************/
+/* Reset                              */
+/**************************************/
+
+*, *::before, *::after
+{
+	box-sizing: border-box;
+	margin: 0;
+	outline: none;
+	padding: 0;
+}
+
+/**************************************/
+/* Style                              */
+/**************************************/
+
+/* Les couleurs sont réunies ici : on les change à un seul endroit */
+:root
+{
+	--fond: #f7f4ee;
+	--vert: #5f7356;
+	--vert-fonce: #4c5d45;
+	--texte: #3b352e;
+}
+
+body
+{
+	background: var(--fond);
+	color: var(--texte);
+}
+
+/* Les classes de Bootstrap font le gros du travail (boutons, cartes, grille).
+   Ici on change seulement ses couleurs pour retrouver notre vert. */
+.btn-success
+{
+	--bs-btn-bg: var(--vert);
+	--bs-btn-border-color: var(--vert);
+	--bs-btn-hover-bg: var(--vert-fonce);
+	--bs-btn-hover-border-color: var(--vert-fonce);
+	--bs-btn-active-bg: var(--vert-fonce);
+	--bs-btn-active-border-color: var(--vert-fonce);
+	--bs-btn-disabled-bg: var(--vert);
+	--bs-btn-disabled-border-color: var(--vert);
+}
+
+.btn-link
+{
+	color: var(--vert);
+}
+
+/* Le reset a supprimé le contour : on le remet seulement au clavier */
+:focus-visible
+{
+	outline: 2px solid var(--texte);
+	outline-offset: 2px;
+}
+
+/**************************************/
+/* Carte et colonne de droite         */
+/**************************************/
+
+/* Leaflet a besoin d'une hauteur, sinon la carte est invisible */
+#map
+{
+	border-radius: 8px;
+	height: 50vh;
+}
+
+/**************************************/
+/* Responsive                         */
+/**************************************/
+
+/* À partir de 992 px (breakpoint "lg" de Bootstrap) : la carte est plus haute
+   et la colonne de droite défile si elle est trop longue */
+@media (min-width: 992px)
+{
+	#map
+	{
+		height: 70vh;
+	}
+
+	#side
+	{
+		max-height: 70vh;
+		overflow-y: auto;
+	}
+}
