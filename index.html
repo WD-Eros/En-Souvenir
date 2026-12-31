@@ -2,7 +2,7 @@
 <html lang="fr">
 	<head>
 		<meta charset="UTF-8">
-		<!-- Adapte la page à la largeur de l'écran du téléphone (responsive) -->
+		<!-- Adapte la page à la largeur de l'écran pour le responsive -->
 		<meta name="viewport" content="initial-scale=1, height=device-height, viewport-fit=cover, width=device-width">
 		<!-- Seuls les scripts de notre propre site sont autorisés -->
 		<meta http-equiv="Content-Security-Policy" content="script-src 'self';">
@@ -10,30 +10,28 @@
 		<meta name="author" content="Nicolas.Magurno@etu.univ-smb.fr">
 		<meta name="description" content="Mes photos rangées par lieu sur une carte">
 
-		<!-- Icônes et manifeste de la PWA -->
 		<link rel="apple-touch-icon" sizes="180x180" href="./favicon/apple-touch-icon.png">
 		<link rel="icon" type="image/png" href="./favicon/favicon-96x96.png" sizes="96x96">
 		<link rel="icon" type="image/svg+xml" href="./favicon/favicon.svg">
 		<link rel="shortcut icon" href="./favicon/favicon.ico">
 		<link rel="manifest" href="./favicon/site.webmanifest">
 
-		<!-- Styles : Bootstrap (l'interface), Leaflet (la carte), puis les nôtres -->
+		<!-- Styles et design : Bootstrap (l'interface), Leaflet (la carte), puis mon css en dernier -->
 		<link rel="stylesheet" href="./lib/bootstrap/css/bootstrap.min.css">
 		<link rel="stylesheet" href="./lib/leaflet/dist/leaflet.css">
 		<link rel="stylesheet" href="./css/style.css">
 
-		<!-- Scripts : "defer" = exécutés une fois la page lue -->
+		<!-- Scripts et libraries : "defer" = exécutés une fois la page lue -->
 		<script defer src="./lib/bootstrap/js/bootstrap.bundle.min.js"></script>
 		<script defer src="./lib/leaflet/dist/leaflet.js"></script>
 		<script defer src="./js/pwa.js"></script>
 		<script defer src="./js/app.js"></script>
 
-		<title>Mes lieux</title>
+		<title>En souvenir</title>
 	</head>
 	<body>
 
-		<!-- En-tête : titre et choix de l'écran.
-		     Classes Bootstrap : container (largeur), btn (bouton), d-flex (côte à côte) -->
+		<!-- En-tête : titre et choix de l'écran. Classes Bootstrap : container (largeur), btn (bouton), d-flex (côte à côte) -->
 		<header class="container py-3">
 			<h1 class="h3 text-center mb-3">Mes lieux</h1>
 			<nav class="d-flex gap-2">
