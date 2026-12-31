@@ -16,99 +16,78 @@
 /* Style                              */
 /**************************************/
 
-/* ----- La page : fond gris clair, texte noir, police d'époque ----- */
+/* ----- Les couleurs du site (changer ici change tout le site) ----- */
+:root
+{
+	--fond: #f7f4ee;
+	--vert: #5f7356;
+	--vert-fonce: #4c5d45;
+	--texte: #3b352e;
+}
+
+/* ----- La page ----- */
 body
 {
-	background-color: #e8e8e8;
-	color: #000000;
+	background-color: var(--fond);
+	color: var(--texte);
 	font-family: "Times New Roman", Times, serif;
 	font-size: 16px;
 }
 
-/* ----- Titres : simples, bleu foncé ----- */
+/* ----- Titres ----- */
 h1
 {
-	color: #000080;
 	font-size: 28px;
 	text-align: center;
-	border-bottom: 2px solid #000080;
-	padding-bottom: 8px;
 	margin-bottom: 12px;
 }
 
-h2, h3
-{
-	color: #000080;
-}
-
-/* ----- Liens : bleus et soulignés comme avant ----- */
+/* ----- Liens ----- */
 a
 {
-	color: #0000ee;
+	color: var(--vert-fonce);
 	text-decoration: underline;
 }
 
-/* ----- Boutons : gris relief, façon vieux Windows ----- */
-.btn, .btn-success
+/* ----- Boutons : un rectangle qui prend toute la largeur ----- */
+.btn
 {
-	--bs-btn-color: #000000;
-	--bs-btn-bg: #d4d0c8;
-	--bs-btn-border-color: #ffffff;
-	--bs-btn-hover-color: #000000;
-	--bs-btn-hover-bg: #c0c0c0;
-	--bs-btn-hover-border-color: #ffffff;
-	--bs-btn-active-color: #000000;
-	--bs-btn-active-bg: #a0a0a0;
-	--bs-btn-active-border-color: #808080;
-	--bs-btn-disabled-color: #808080;
-	--bs-btn-disabled-bg: #d4d0c8;
-	--bs-btn-disabled-border-color: #ffffff;
-	--bs-btn-border-width: 2px;
-	--bs-btn-border-radius: 0;
-	border-style: outset;
-	font-family: Arial, Helvetica, sans-serif;
-	font-size: 14px;
+	width: 100%;
+	border-radius: 0;
 }
 
-/* ----- Cartes (météo, souvenirs) : cadre noir fin, pas d'arrondi ----- */
+/* ----- Boutons verts : vert normal, vert plus sombre au survol ----- */
+.btn-success
+{
+	--bs-btn-color: #ffffff;
+	--bs-btn-bg: var(--vert);
+	--bs-btn-border-color: var(--vert);
+	--bs-btn-hover-color: #ffffff;
+	--bs-btn-hover-bg: var(--vert-fonce);
+	--bs-btn-hover-border-color: var(--vert-fonce);
+	--bs-btn-active-color: #ffffff;
+	--bs-btn-active-bg: var(--vert-fonce);
+	--bs-btn-active-border-color: var(--vert-fonce);
+	--bs-btn-disabled-bg: var(--vert);
+	--bs-btn-disabled-border-color: var(--vert);
+}
+
+/* ----- Cartes (météo, souvenirs) : simples, sans arrondi ----- */
 .card
 {
-	background-color: #ffffff;
-	border: 1px solid #000000;
 	border-radius: 0;
 }
 
-.card-img-top
-{
-	border-radius: 0;
-}
-
-/* ----- Carte Leaflet : cadre enfoncé ----- */
+/* ----- Carte Leaflet ----- */
 #map
 {
-	border: 2px inset #808080;
 	height: 50vh;
-}
-
-/* ----- Fenêtre d'installation ----- */
-.modal-content
-{
-	background-color: #d4d0c8;
-	border: 2px outset #ffffff;
-	border-radius: 0;
-}
-
-/* ----- Photo et vidéo : cadre simple ----- */
-img, video, canvas
-{
-	border: 1px solid #000000;
-	border-radius: 0;
 }
 
 /* ----- Le contour au clavier (le reset l'avait supprimé) ----- */
 :focus-visible
 {
-	outline: 2px dotted #000000;
+	outline: 2px solid var(--texte);
 	outline-offset: 2px;
 }
 
