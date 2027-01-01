@@ -57,7 +57,6 @@ a
 }
 
 /* ----- Boutons verts : vert normal, vert plus sombre au survol ----- */
-/* Enlever les commentaires
 .btn-success
 {
 	--bs-btn-color: #ffffff;
@@ -72,7 +71,6 @@ a
 	--bs-btn-disabled-bg: var(--vert);
 	--bs-btn-disabled-border-color: var(--vert);
 }
-*/
 
 /* ----- Cartes (météo, souvenirs) : simples, sans arrondi ----- */
 .card
@@ -81,12 +79,10 @@ a
 }
 
 /* ----- Carte Leaflet ----- */
-/* Enlever les commentaires
 #map
 {
-	height: 50vh;
+	height: 40vh;
 }
-*/
 
 /* ----- Le contour au clavier (le reset l'avait supprimé) ----- */
 /* Enlever les commentaires
@@ -98,7 +94,6 @@ a
 */
 
 /* ----- Grand écran : la carte est plus haute, la colonne défile ----- */
-/* Enlever les commentaires
 @media (min-width: 992px)
 {
 	#map
@@ -112,4 +107,3 @@ a
 		overflow-y: auto;
 	}
 }
-*/
