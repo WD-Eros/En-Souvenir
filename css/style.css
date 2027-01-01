@@ -53,7 +53,7 @@ a
 .btn
 {
 	width: 100%;
-	/*border-radius: 0; Enlever les commentaires*/
+	border-radius: 0;
 }
 
 /* ----- Boutons verts : vert normal, vert plus sombre au survol ----- */
@@ -81,19 +81,24 @@ a
 }
 
 /* ----- Carte Leaflet ----- */
+/* Enlever les commentaires
 #map
 {
 	height: 50vh;
 }
+*/
 
 /* ----- Le contour au clavier (le reset l'avait supprimé) ----- */
+/* Enlever les commentaires
 :focus-visible
 {
 	outline: 2px solid var(--texte);
 	outline-offset: 2px;
 }
+*/
 
 /* ----- Grand écran : la carte est plus haute, la colonne défile ----- */
+/* Enlever les commentaires
 @media (min-width: 992px)
 {
 	#map
@@ -107,3 +112,4 @@ a
 		overflow-y: auto;
 	}
 }
+*/
