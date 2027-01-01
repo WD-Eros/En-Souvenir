@@ -16,12 +16,13 @@
 /* Style                              */
 /**************************************/
 
-/* ----- Les couleurs du site (changer ici change tout le site) ----- */
+/* ----- Les couleurs du site ----- */
 :root
 {
 	--fond: #f7f4ee;
 	--vert: #5f7356;
 	--vert-fonce: #4c5d45;
+	--blanc: #ffffff;
 	--texte: #3b352e;
 }
 
@@ -43,11 +44,13 @@ h1
 }
 
 /* ----- Liens ----- */
+
 a
 {
 	color: var(--vert-fonce);
-	/*text-decoration: underline; Enlever les commentaires*/
+	text-decoration: underline;
 }
+
 
 /* ----- Boutons : un rectangle qui prend toute la largeur ----- */
 .btn
@@ -59,13 +62,13 @@ a
 /* ----- Boutons verts : vert normal, vert plus sombre au survol ----- */
 .btn-success
 {
-	--bs-btn-color: #ffffff;
+	--bs-btn-color: var(--blanc);
 	--bs-btn-bg: var(--vert);
 	--bs-btn-border-color: var(--vert);
-	--bs-btn-hover-color: #ffffff;
+	--bs-btn-hover-color: var(--blanc);
 	--bs-btn-hover-bg: var(--vert-fonce);
 	--bs-btn-hover-border-color: var(--vert-fonce);
-	--bs-btn-active-color: #ffffff;
+	--bs-btn-active-color: var(--blanc);
 	--bs-btn-active-bg: var(--vert-fonce);
 	--bs-btn-active-border-color: var(--vert-fonce);
 	--bs-btn-disabled-bg: var(--vert);
@@ -85,13 +88,12 @@ a
 }
 
 /* ----- Le contour au clavier (le reset l'avait supprimé) ----- */
-/* Enlever les commentaires
 :focus-visible
 {
 	outline: 2px solid var(--texte);
 	outline-offset: 2px;
 }
-*/
+
 
 /* ----- Grand écran : la carte est plus haute, la colonne défile ----- */
 @media (min-width: 992px)
@@ -104,6 +106,6 @@ a
 	#side
 	{
 		max-height: 70vh;
-		/*overflow-y: auto;*/
+		overflow-y: auto;
 	}
 }
