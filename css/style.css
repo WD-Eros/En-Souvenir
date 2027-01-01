@@ -44,13 +44,11 @@ h1
 }
 
 /* ----- Liens ----- */
-/*
 a
 {
 	color: var(--vert-fonce);
 	text-decoration: underline;
 }
-*/
 
 /* ----- Boutons : un rectangle qui prend toute la largeur ----- */
 .btn
