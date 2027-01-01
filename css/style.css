@@ -46,17 +46,18 @@ h1
 a
 {
 	color: var(--vert-fonce);
-	text-decoration: underline;
+	/*text-decoration: underline; Enlever les commentaires*/
 }
 
 /* ----- Boutons : un rectangle qui prend toute la largeur ----- */
 .btn
 {
 	width: 100%;
-	border-radius: 0;
+	/*border-radius: 0; Enlever les commentaires*/
 }
 
 /* ----- Boutons verts : vert normal, vert plus sombre au survol ----- */
+/* Enlever les commentaires
 .btn-success
 {
 	--bs-btn-color: #ffffff;
@@ -71,6 +72,7 @@ a
 	--bs-btn-disabled-bg: var(--vert);
 	--bs-btn-disabled-border-color: var(--vert);
 }
+*/
 
 /* ----- Cartes (météo, souvenirs) : simples, sans arrondi ----- */
 .card
